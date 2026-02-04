@@ -1,0 +1,1 @@
+Anime Streaming Site V1\nStatic | Role-based | GitHub Pages ready

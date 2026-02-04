@@ -1,0 +1,1 @@
+const ROLE_LEVEL={User:0,Admin:1,Manager:2,'Co-Founder':3,Founder:4,'Co-Owner':5,Owner:6};
